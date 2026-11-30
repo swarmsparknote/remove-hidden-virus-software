@@ -26,7 +26,7 @@
 
 <!-- Button 1 -->
 <div align="center">
-  <a href="https://share.google/BSJ6vbpe6onCt025Y">
+  <a href="https://share.google/L6n6gxWHO8ZAwOJiG">
     <img src="https://img.shields.io/badge/📖%20OPEN%20THE%20GUIDE-B71C1C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF5350" alt="Open the Guide" />
   </a>
 </div>
@@ -88,7 +88,7 @@ Most "virus removal" articles just say "run an antivirus." **This guide shows yo
 
 <!-- Button 2 -->
 <div align="center">
-  <a href="https://share.google/BSJ6vbpe6onCt025Y">
+  <a href="https://share.google/L6n6gxWHO8ZAwOJiG">
     <img src="https://img.shields.io/badge/🚀%20START%20THE%20GUIDE-B71C1C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF5350" alt="Start the Guide" />
   </a>
 </div>
@@ -238,7 +238,7 @@ Yes — full reset workflow.
 
 <!-- Button 3 -->
 <div align="center">
-  <a href="https://share.google/BSJ6vbpe6onCt025Y">
+  <a href="https://share.google/L6n6gxWHO8ZAwOJiG">
     <img src="https://img.shields.io/badge/⬇️%20OPEN%20THE%20GUIDE-B71C1C?style=for-the-badge&logo=google&labelColor=1A1A1A&color=EF5350" alt="Open the Guide" />
   </a>
 </div>
